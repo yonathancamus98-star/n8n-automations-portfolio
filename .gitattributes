@@ -1,0 +1,14 @@
+# binarios: nunca convertir saltos de linea
+*.pdf binary
+*.mp4 binary
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary
+
+# texto
+*.md text
+*.json text
+*.csv text

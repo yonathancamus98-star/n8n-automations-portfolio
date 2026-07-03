@@ -1,0 +1,21 @@
+# === SECRETOS - NUNCA SUBIR ===
+*.env
+.env*
+*credentials*
+*secrets*
+*_secret*
+*token*
+*apikey*
+*api_key*
+*.pem
+*.key
+
+# Archivos temporales
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# n8n exports con credenciales (revisar antes de forzar)
+*_with_creds.json

@@ -1,0 +1,25 @@
+paquete;tipo;opcion;descripcion
+Estándar;Entrada;Ensalada César;Lechuga romana con crutones parmesano y aderezo césar
+Estándar;Entrada;Crema de zapallo;Crema suave de zapallo con toques de jengibre
+Estándar;Entrada;Carpaccio de res;Finas láminas de res con rúcula y parmesano
+Estándar;Plato principal;Lomo de res;Lomo al grill con salsa de champiñones y papas doradas
+Estándar;Plato principal;Salmón a la plancha;Filete de salmón con vegetales salteados y arroz
+Estándar;Plato principal;Pollo relleno;Pechuga rellena de espinaca y queso con puré
+Estándar;Postre;Tiramisú;Clásico tiramisú italiano
+Estándar;Postre;Mousse de chocolate;Mousse de chocolate belga con frutos rojos
+Estándar;Postre;Cheesecake;Cheesecake de frutos del bosque
+Premium;Entrada fría;Tartar de salmón;Tartar de salmón con aguacate y tostadas
+Premium;Entrada fría;Ceviche;Ceviche de pescado fresco estilo peruano
+Premium;Entrada caliente;Risotto de hongos;Risotto cremoso con mix de hongos silvestres
+Premium;Entrada caliente;Ravioles de langosta;Ravioles artesanales rellenos de langosta
+Premium;Plato principal;Filete mignon;Filete mignon con reducción de vino tinto
+Premium;Plato principal;Cordero al romero;Rack de cordero con hierbas provenzales
+Premium;Plato principal;Robalo en costra;Robalo en costra de frutos secos con risotto
+Premium;Postre;Petit fours;Selección de mini postres gourmet
+Premium;Postre;Soufflé de chocolate;Soufflé caliente de chocolate con helado
+Corporativo;Coffee break;Mañana;Café y té con jugos croissants muffins y frutas
+Corporativo;Almuerzo;Entrada;Ensalada mixta o sopa del día
+Corporativo;Almuerzo;Principal;Opción de carne o pollo con guarnición
+Corporativo;Coffee break;Tarde;Café y té con sándwiches y galletas
+Básico;Cocktail;Salado;Empanadas surtidas con brochetas de pollo y canapés variados
+Básico;Cocktail;Dulce;Mini tartaletas con alfajores y frutas con chocolate
