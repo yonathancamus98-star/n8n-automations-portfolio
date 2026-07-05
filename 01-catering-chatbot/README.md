@@ -10,9 +10,9 @@ Asistente virtual en Telegram para una empresa de catering que automatiza la ate
 
 Conversación real con el bot en Telegram: consulta de precios, agendamiento con confirmación por email, análisis de una foto de referencia, respuesta a nota de voz y bloqueo de un intento de prompt injection.
 
-https://github.com/yonathancamus98-star/n8n-automations-portfolio/raw/main/01-catering-chatbot/assets/demo.mp4
+<img src="./assets/demo.gif" width="320" alt="Demo del chatbot en Telegram (vista previa 2x)" />
 
-> ▶️ El video (`assets/demo.mp4`) se reproduce directamente en GitHub.
+> ▶️ Vista previa acelerada (2x). Video completo: [assets/demo.mp4](./assets/demo.mp4)
 
 ---
 
